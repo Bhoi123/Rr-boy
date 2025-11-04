@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Color Prediction — Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Color Prediction — Demo</h1>
+      <div class="balance">Balance: ₹<span id="balance">100</span></div>
+    </header>
+
+    <main>
+      <section class="controls">
+        <label>Bet amount: ₹<input type="number" id="bet" min="1" value="10"></label>
+        <button id="placeBet">Place Bet</button>
+        <div class="note">This is a <strong>demo (no real money)</strong> app. All data stored locally.</div>
+      </section>
+
+      <section class="board">
+        <div class="option" data-color="Red" id="opt-red">RED</div>
+        <div class="option" data-color="Green" id="opt-green">GREEN</div>
+        <div class="option" data-color="Violet" id="opt-violet">VIOLET</div>
+      </section>
+
+      <section class="timer-area">
+        <div id="timer">—</div>
+        <div id="result">Result: —</div>
+      </section>
+
+      <section class="history">
+        <h2>History</h2>
+        <ul id="historyList"></ul>
+      </section>
+    </main>
+
+    <footer>
+      <small>Demo app — convert to APK with wrappers like WebView or PWA builder.</small>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
